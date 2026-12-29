@@ -1,5 +1,9 @@
 # 前端领航员 · 大前端全栈成长地图
 
+[在线学习](https://runningshrimp.github.io/big-front-knowledge/)　[全部学习站](https://runningshrimp.github.io/my-navigation/)　[自测](https://runningshrimp.github.io/big-front-knowledge/selftest.html)　[分阶段练习](https://runningshrimp.github.io/felearn/)
+
+查某个概念时，从地图进入对应主题，读完就能做自测。想按学习顺序逐步练习，可以从上方的「分阶段练习」进入前端学习地图。
+
 一个**纯静态**的前端学习站点：51 个知识点、7 大模块，从 HTML 语义化一路走到综合实战与面试。每个知识点页都内置可做题、可判题的练习，并附带一整套基于学习科学的功能，帮助你真正记住、真正会用。
 
 ## 站点简介
